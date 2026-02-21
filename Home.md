@@ -50,7 +50,49 @@ These are the rules we came up with for our server. Of course, you can change th
 - Custom [Placeholders](#placeholders)
 - A rudimentary API (ask on [Discord](https://discord.gg/xzdbetZVrn) or look
   on [GitHub](https://github.com/arvitus/DragonEggGame) for usage)
-- **IMPORTANT: It breaks when there is more than one Dragon Egg!**
+
+> [!IMPORTANT]
+> **It breaks when there is more than one Dragon Egg!**
+
+> [!TIP]
+> If the mod says that the egg is in a player's inventory, but it is not, it is most likely in the player's Ender Chest.
+
+## Commands
+| Command              | Description                                          | Permission (default)   | OP Level    |
+|----------------------|------------------------------------------------------|------------------------|-------------|
+| `/dragon_egg bearer` | Info about the current bearer and the egg's location | `deg.bearer` (✅)       | `ALL (0)`   |
+| `/dragon_egg info`   | Info about the game                                  | `deg.info` (✅)         | `ALL (0)`   |
+| `/deg`               | Mod info                                             | `deg.admin` (❌)        | `OWNER (4)` |
+| `/deg reload`        | Reloads the config                                   | `deg.admin.reload` (❌) | `OWNER (4)` |
+
+## Placeholders
+Placeholder format: `%placeholder%`
+
+| Placeholder          | Description                                                     | Permission                        | OP Level    | Default |
+|----------------------|-----------------------------------------------------------------|-----------------------------------|-------------|:-------:|
+| `deg:bearer`         | The current bearer of the egg                                   |                                   |             |    ✅    |
+| `deg:pos`            | The current location of the egg, respecting visibility settings |                                   |             |    ✅    |
+| `deg:exact_pos`      | The exact current location of the egg                           | `deg.placeholders.exact_pos`      | `OWNER (4)` |    ❌    |
+| `deg:randomized_pos` | The randomized current location of the egg                      | `deg.placeholders.randomized_pos` | `OWNER (4)` |    ❌    |
+| `deg:item`           | A hover text displaying the Dragon Egg                          |                                   |             |    ✅    |
+
+## Predicates
+
+The mod provides predicates that can be used in commands (also in-game).
+
+| Predicate       | Description                                         |
+|-----------------|-----------------------------------------------------|
+| `deg:is_bearer` | Matches the current bearer of the egg.              |
+| `deg:is_nearby` | Matches players within the reward range of the egg. |
+
+Example: `/execute as @a if predicate deg:is_bearer run say I am the bearer!`
+
+## Default Configs
+
+The config files are too long to be included here. You can find the default configs for different mod versions here:
+
+- [**Version `1.x`**](https://github.com/arvitus/DragonEggGame/blob/main/assets/configs/config_v1.conf)
+- [**Version `2.x`**](https://github.com/arvitus/DragonEggGame/blob/main/assets/configs/config_v2.conf)
 
 ## Guides
-[How to view the total times of players holding the egg](./#How-to-view-the-total-times-of-players-holding-the-egg)
+- ### [How to view the total times of players holding the egg](./#How-to-view-the-total-times-of-players-holding-the-egg)
