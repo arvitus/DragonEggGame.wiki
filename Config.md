@@ -11,3 +11,10 @@
 | `point-marker-description` | The description of the BlueMap point marker.                                                                                                                                                                                                                    | `Come and get it!`                                                                                                                                                   | `1.0`              |
 | `point-marker-icon`        | The URL of the BlueMap point marker icon.                                                                                                                                                                                                                       | [`https://minecraft.wiki/images/thumb/Dragon_Egg_JE4.png/150px-Dragon_Egg_JE4.png`](https://minecraft.wiki/images/thumb/Dragon_Egg_JE4.png/150px-Dragon_Egg_JE4.png) | `1.0`              |
 | `search-radius`            | The radius that is used to randomize the dragon egg position.                                                                                                                                                                                                   | `25`                                                                                                                                                                 | `1.0`              |
+
+## Default Configs
+
+The config files are too long to be included here. You can find the default configs for different mod versions here:
+
+- [**Version `1.x`**](https://github.com/arvitus/DragonEggGame/blob/main/assets/configs/config_v1.conf)
+- [**Version `2.x`**](https://github.com/arvitus/DragonEggGame/blob/main/assets/configs/config_v2.conf)
