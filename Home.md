@@ -104,12 +104,5 @@ valid Minecraft command, including commands added by other mods.
 **You can read more about how to use `Actions` and what you can do with them on
 the [Actions page](../Actions)!**
 
-## Default Configs
-
-The config files are too long to be included here. You can find the default configs for different mod versions here:
-
-- [**Version `1.x`**](https://github.com/arvitus/DragonEggGame/blob/main/assets/configs/config_v1.conf)
-- [**Version `2.x`**](https://github.com/arvitus/DragonEggGame/blob/main/assets/configs/config_v2.conf)
-
 ## Guides
 - ### [How to view the total times of players holding the egg](./#How-to-view-the-total-times-of-players-holding-the-egg)
