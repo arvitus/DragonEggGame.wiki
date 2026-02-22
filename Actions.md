@@ -78,7 +78,7 @@ The [functions](#additional-functions) `round(a, b)`, `floor(a)`, and `ceil(a)` 
 
 For information on default functions and operators, see: https://www.objecthunter.net/exp4j/
 
-## Available Variables
+## Variables
 
 | Name               | Type     | Description                                                                                                   |
 |--------------------|----------|---------------------------------------------------------------------------------------------------------------|
@@ -102,7 +102,7 @@ For information on default functions and operators, see: https://www.objecthunte
 | `randY`            | `int`    | The randomized Y block coordinate of the egg.                                                                 |
 | `randZ`            | `int`    | The randomized Z block coordinate of the egg.                                                                 |
 
-## Additional Functions
+## Functions
 
 For a list of default functions, look [here](https://www.objecthunter.net/exp4j/#Built-in_functions).
 
@@ -113,7 +113,7 @@ For a list of default functions, look [here](https://www.objecthunter.net/exp4j/
 | `max(a, b)` -> `double`   | Returns the larger of `a` and `b`                                      | `max(5, 8)` -> `8.0`          |
 | `round(a, b)` -> `double` | Rounds `a` to `b` decimal places                                       | `round(3.14159, 2)` -> `3.14` |
 
-## Additional operators
+## Operators
 
 For a list of default operators, look [here](https://www.objecthunter.net/exp4j/).
 
