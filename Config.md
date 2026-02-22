@@ -1,3 +1,5 @@
+# Config Options
+
 | Option                     | Description                                                                                                                                                                                                                                                     | Default                                                                                                                                                              | Version Introduced |
 |----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|
 | `actions`                  | Actions that are executed on certain triggers.<br/>You can specify different actions and also specify a condition that must be met for the action to run.<br/><br/>You can read more about how to use Actions and what you can do with them [here](../Actions). | `[]` (empty list)                                                                                                                                                    | `2.0`              |
@@ -12,7 +14,7 @@
 | `point-marker-icon`        | The URL of the BlueMap point marker icon.                                                                                                                                                                                                                       | [`https://minecraft.wiki/images/thumb/Dragon_Egg_JE4.png/150px-Dragon_Egg_JE4.png`](https://minecraft.wiki/images/thumb/Dragon_Egg_JE4.png/150px-Dragon_Egg_JE4.png) | `1.0`              |
 | `search-radius`            | The radius that is used to randomize the dragon egg position.                                                                                                                                                                                                   | `25`                                                                                                                                                                 | `1.0`              |
 
-## Default Configs
+# Default Configs
 
 The config files are too long to be included here. You can find the default configs for different mod versions here:
 
