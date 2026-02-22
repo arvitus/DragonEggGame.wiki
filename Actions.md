@@ -7,8 +7,10 @@ sending announcements to giving rewards (e.g. effects) for having the egg. They 
 based on the time a player holds the egg.
 
 Currently, an `Action` is a Minecraft command that is executed by the server, if a condition is met. You can use any
-valid
-Minecraft command, including commands added by other mods.
+valid Minecraft command, including commands added by other mods.
+
+> [!IMPORTANT]
+> `Actions` are **only** available in version `2.0` and later.
 
 # Structure
 
