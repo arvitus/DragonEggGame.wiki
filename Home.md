@@ -46,6 +46,7 @@ These are the rules we came up with for our server. Of course, you can change th
       support [placeholders and the QuickText format](https://placeholders.pb4.eu/user/general/)
     - Run [Actions](#actions) based on events (e.g. when the egg placed)
     - Customizable [BlueMap](https://modrinth.com/mod/bluemap) marker
+    - Prevent the egg from entering Ender Chests or Shulker Boxes and Bundles
 - [BlueMap](https://modrinth.com/mod/bluemap) integration. *Discord integration is also planned in the far future*
 - Custom [Placeholders](#placeholders)
 - A rudimentary API (ask on [Discord](https://discord.gg/xzdbetZVrn) or look
@@ -86,6 +87,22 @@ The mod provides predicates that can be used in commands (also in-game).
 | `deg:is_nearby` | Matches players within the reward range of the egg. |
 
 Example: `/execute as @a if predicate deg:is_bearer run say I am the bearer!`
+
+## [Actions](../Actions)
+
+Since version `2.0` you can specify `Actions` that are triggered on
+certain [events](https://github.com/arvitus/DragonEggGame/wiki/Actions#triggers) and executed if the condition is met.
+
+Originally designed as a way to add rewards, `Actions` evolved into a flexible and powerful event-based system that lets
+you add basically any functionality you want, however you want it. `Actions` allow you to do anything from
+sending announcements to giving rewards (e.g. effects) for having the egg. They will even let you give better rewards
+based on the time a player holds the egg.
+
+Currently, an `Action` is a Minecraft command that is executed by the server, if a condition is met. You can use any
+valid Minecraft command, including commands added by other mods.
+
+**You can read more about how to use `Actions` and what you can do with them on
+the [Actions page](../Actions)!**
 
 ## Default Configs
 
