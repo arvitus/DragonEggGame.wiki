@@ -107,4 +107,5 @@ valid Minecraft command, including commands added by other mods.
 the [Actions page](./Actions)!**
 
 ## Guides
-- ### [How to view the total times of players holding the egg](./How-to-view-the-total-times-of-players-holding-the-egg)
+- ### [How to view the total times of players holding the egg](./Guides#how-to-create-a-scoreboard-to-view-the-total-times-of-players-holding-the-egg)
+- ### [How to add an alarm when the egg is being stolen](./Guides#how-to-add-an-alarm-when-the-egg-is-being-stolen)
