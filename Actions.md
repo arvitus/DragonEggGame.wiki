@@ -33,15 +33,16 @@ Structure of an `Action` object:
 
 Triggers define when an `Action` is called.
 
-| Name                | It is called ...                                                            |
-|---------------------|-----------------------------------------------------------------------------|
-| `deg:block`         | when the egg is placed as a block.                                          |
-| `deg:item`          | when the egg becomes an item (e.g. is dropped).                             |
-| `deg:inventory`     | when the egg is placed in a block inventory (e.g. chest).                   |
-| `deg:entity`        | when the egg is placed in an entity inventory (e.g. item frame, chest boat) |
-| `deg:player`        | when the egg enters a players inventory.                                    |
-| `deg:falling_block` | when the egg becomes a falling block entity.                                |
-| `deg:second`        | every second.                                                               |
+| Name                 | It is called ...                                                            | Additional Placeholders       | Version Added |
+|----------------------|-----------------------------------------------------------------------------|-------------------------------|---------------|
+| `deg:block`          | when the egg is placed as a block.                                          |                               | `2.0`         |
+| `deg:item`           | when the egg becomes an item (e.g. is dropped).                             |                               | `2.0`         |
+| `deg:inventory`      | when the egg is placed in a block inventory (e.g. chest).                   |                               | `2.0`         |
+| `deg:entity`         | when the egg is placed in an entity inventory (e.g. item frame, chest boat) |                               | `2.0`         |
+| `deg:player`         | when the egg enters a players inventory.                                    |                               | `2.0`         |
+| `deg:falling_block`  | when the egg becomes a falling block entity.                                |                               | `2.0`         |
+| `deg:second`         | every second.                                                               |                               | `2.0`         |
+| `deg:bearer_changed` | after the bearer changed, e.g. someone stole the egg.                       | `old_bearer`, `old_bearer_id` | `2.3`         |
 
 > [!NOTE] 
 > All entities (items, falling blocks, players, etc.) will trigger multiple times if they move while holding
