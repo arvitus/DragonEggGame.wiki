@@ -53,10 +53,10 @@ the egg.
 Command placeholders are available in `Action` commands and use the format `{{<placeholder>}}`, where `<placeholder>` must be
 replaced with the placeholder name.
 
-| Name             | Description                                                                 |
-|------------------|-----------------------------------------------------------------------------|
-| `bearer`         | The name of the bearer.                                                     |
-| `bearer_id`      | The UUID of the bearer.                                                     |
+| Name             | Description                                                                       |
+|------------------|-----------------------------------------------------------------------------------|
+| `bearer`         | The name of the bearer.                                                           |
+| `bearer_id`      | The UUID of the bearer.                                                           |
 | `nearby`         | Shortcut for `@a[predicate=deg:is_nearby]` (see [predicates](./home#predicates)). |
 
 > [!NOTE]
@@ -64,7 +64,7 @@ replaced with the placeholder name.
 
 # Expressions
 
-Expressions are a way to calculate a value based on various [variables](#available-variables) related to the egg's
+Expressions are a way to calculate a value based on various [variables](#variables) related to the egg's
 state. Expression variables are numbers and expressions also return a number. If used as a [condition](#structure), the
 expression is considered `true` if the result is not equal to `0`.
 
@@ -74,7 +74,7 @@ expression. The result of the expression will then be inserted in place of the p
 > [!IMPORTANT] 
 > Make sure the result is a type that is compatible with the type expected by the command!
 For example, most commands expect integer values, so make sure the calculation results in an integer in those cases.
-The [functions](#additional-functions) `round(a, b)`, `floor(a)`, and `ceil(a)` can help with that.
+The [functions](#functions) `round(a, b)`, `floor(a)`, and `ceil(a)` can help with that.
 
 > [!TIP]
 > If the result of an expression is a full number, it will be converted to an integer automatically. E.g. `round(3.0214, 1) + 2.0` -> `5`. Although, because of [floating-point errors](https://en.wikipedia.org/wiki/Floating-point_arithmetic#Accuracy_problems) it is advised to always convert to an integer explicitly, if one is required.

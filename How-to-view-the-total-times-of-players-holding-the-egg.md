@@ -3,7 +3,7 @@
 > *This is planned to become a native feature of the mod eventually, but for the foreseeable future this is the preferred method.*
 
 > [!IMPORTANT]
-> You need to set this up **before** anyone gets the Dragon Egg for the first time. Otherwise the values will be inaccurate. Setting this up at a later time, will **NOT** account for the already played time.
+> You need to set this up **before** anyone gets the Dragon Egg for the first time. Otherwise, the values will be inaccurate. Setting this up at a later time, will **NOT** account for the already played time.
 ## Setup
 Create scoreboards and conversion values
 ```mcfunction

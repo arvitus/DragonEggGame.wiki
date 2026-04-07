@@ -40,7 +40,7 @@ These are the rules we came up with for our server. Of course, you can change th
 - Dragon Egg may teleport to spawn, when trying to destroy it or if it is otherwise lost or too far from a player
 - [Commands](#commands) for information about the game, the current bearer and the egg's (approximate) location
 - Global message when the egg is stolen
-- Extensive [customization options](#default-configs)
+- Extensive [customization options](./Config#default-configs)
     - Per state (e.g. held by player, in chest, etc.) customization of egg visibility
     - All messages can be customized and
       support [placeholders and the QuickText format](https://placeholders.pb4.eu/user/general/)
@@ -90,7 +90,7 @@ The mod provides predicates that can be used in commands (also in-game).
 
 Example: `/execute as @a if predicate deg:is_bearer run say I am the bearer!`
 
-## [Actions](../Actions)
+## [Actions](./Actions)
 
 Since version `2.0` you can specify `Actions` that are triggered on
 certain [events](https://github.com/arvitus/DragonEggGame/wiki/Actions#triggers) and executed if the condition is met.
@@ -104,7 +104,7 @@ Currently, an `Action` is a Minecraft command that is executed by the server, if
 valid Minecraft command, including commands added by other mods.
 
 **You can read more about how to use `Actions` and what you can do with them on
-the [Actions page](../Actions)!**
+the [Actions page](./Actions)!**
 
 ## Guides
-- ### [How to view the total times of players holding the egg](./#How-to-view-the-total-times-of-players-holding-the-egg)
+- ### [How to view the total times of players holding the egg](./How-to-view-the-total-times-of-players-holding-the-egg)
