@@ -1,6 +1,8 @@
 # Available Guides
-- ### [View the total times of players holding the egg](#how-to-create-a-scoreboard-to-view-the-total-times-of-players-holding-the-egg)
-- ### [Adding an alarm when the egg is being stolen](#how-to-add-an-alarm-when-the-egg-is-being-stolen)
+### [View the total times of players holding the egg](#how-to-create-a-scoreboard-to-view-the-total-times-of-players-holding-the-egg)
+### [Adding an alarm when the egg is being stolen](#how-to-add-an-alarm-when-the-egg-is-being-stolen)
+
+---
 
 # How to create a scoreboard to view the total times of players holding the egg
 > [!WARNING]
