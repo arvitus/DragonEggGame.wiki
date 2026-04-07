@@ -59,14 +59,14 @@ These are the rules we came up with for our server. Of course, you can change th
 > If the mod says that the egg is in a player's inventory, but it is not, it is most likely in the player's Ender Chest.
 
 ## Commands
-| Command              | Description                                          | Permission           | OP Level    | Default | Version Introduced |
-|----------------------|------------------------------------------------------|----------------------|-------------|:-------:|:------------------:|
-| `/dragon_egg bearer` | Info about the current bearer and the egg's location | `deg.bearer`         | `ALL (0)`   |    ✅    |       `1.0`        |
-| `/dragon_egg info`   | Info about the game                                  | `deg.info`           | `ALL (0)`   |    ✅    |       `1.0`        |
-| `/dragon_egg help`   | List available commands                              | `deg.help`           | `ALL (0)`   |    ✅    |       `2.2`        |
-| `/deg`               | Mod info                                             | `deg.admin.info`     | `OWNER (4)` |    ❌    |       `1.0`        |
-| `/deg reload`        | Reloads the config                                   | `deg.admin.reload`   | `OWNER (4)` |    ❌    |       `1.0`        |
-| `/deg teleport`      | Teleport to the current location of the Dragon Egg   | `deg.admin.teleport` | `OWNER (4)` |    ❌    |       `2.3`        |
+| Command              | Description                                          | Permission           | OP Level    | Default | Version Added |
+|----------------------|------------------------------------------------------|----------------------|-------------|:-------:|:-------------:|
+| `/dragon_egg bearer` | Info about the current bearer and the egg's location | `deg.bearer`         | `ALL (0)`   |    ✅    |     `1.0`     |
+| `/dragon_egg info`   | Info about the game                                  | `deg.info`           | `ALL (0)`   |    ✅    |     `1.0`     |
+| `/dragon_egg help`   | List available commands                              | `deg.help`           | `ALL (0)`   |    ✅    |     `2.2`     |
+| `/deg`               | Mod info                                             | `deg.admin.info`     | `OWNER (4)` |    ❌    |     `1.0`     |
+| `/deg reload`        | Reloads the config                                   | `deg.admin.reload`   | `OWNER (4)` |    ❌    |     `1.0`     |
+| `/deg teleport`      | Teleport to the current location of the Dragon Egg   | `deg.admin.teleport` | `OWNER (4)` |    ❌    |     `2.3`     |
 
 ## Placeholders
 Placeholder format: `%placeholder%`
