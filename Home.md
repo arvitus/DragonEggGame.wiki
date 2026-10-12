@@ -40,7 +40,7 @@ These are the rules we came up with for our server. Of course, you can change th
 - Dragon Egg may teleport to spawn, when trying to destroy it or if it is otherwise lost or too far from a player
 - [Commands](#commands) for information about the game, the current bearer and the egg's (approximate) location
 - Global message when the egg is stolen
-- Extensive [customization options](./Config#default-configs)
+- Extensive [customization options](./Config)
     - Per state (e.g. held by player, in chest, etc.) customization of egg visibility
     - All messages can be customized and
       support [placeholders and the QuickText format](https://placeholders.pb4.eu/user/general/)
